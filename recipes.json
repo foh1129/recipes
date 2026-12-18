@@ -1,6 +1,6 @@
 {
  "version": 1,
- "saved": "2026-12-18T20:45:00Z",
+ "saved": "2026-12-18T21:30:00Z",
  "recipes": [
   {
    "id": "sourdough",
@@ -5217,6 +5217,1280 @@
       },
       {
        "t": "Serve with **pilau rice** and **naan bread**. Leftovers keep for up to 3 days in the fridge, and it freezes well."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crumpets",
+   "title": "Crumpets",
+   "source": "",
+   "time": "About 1 h 30 min, or overnight in the fridge",
+   "tags": [
+    "Baking",
+    "Veggie"
+   ],
+   "created": "2026-12-18T21:05:00Z",
+   "updated": "2026-12-18T21:05:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 12,
+    "unit": "crumpet",
+    "plural": "crumpets"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Flour",
+       "amt": 300,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Sugar",
+       "amt": 4,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Salt",
+       "amt": 6,
+       "unit": "g",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 200,
+       "unit": "ml",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Milk",
+       "amt": 200,
+       "unit": "ml",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Instant yeast",
+       "amt": 5,
+       "unit": "g",
+       "note": "{4}–{6}g if cooking in about 1 hour, or only {1}–{2}g if leaving overnight in the fridge",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 10,
+       "unit": "g",
+       "note": "about 2 tsp",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Clarified butter or ghee",
+       "amt": null,
+       "unit": "",
+       "note": "for greasing the pan and rings",
+       "cat": "Dairy and eggs",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Batter",
+     "steps": [
+      {
+       "t": "Mix [300g flour], [4g sugar] and [6g salt] in a bowl."
+      },
+      {
+       "t": "Add [200ml water], [200ml milk] and [5g instant yeast]. Use [4g]–[6g] yeast if you will cook in about an hour, or just [1g]–[2g] if the batter is going in the fridge overnight."
+      },
+      {
+       "t": "Beat well to develop the gluten."
+      },
+      {
+       "t": "Leave to prove until bubbly on the surface."
+      }
+     ]
+    },
+    {
+     "title": "Cooking",
+     "steps": [
+      {
+       "t": "Just before cooking, stir in [10g baking powder]."
+      },
+      {
+       "t": "Heat 7.5cm (3 inch) crumpet rings in a pan, with the pan and rings lightly coated in **clarified butter or ghee**."
+      },
+      {
+       "t": "Pour batter into each ring until it is about two-thirds full."
+      },
+      {
+       "t": "Cook slowly until cooked through. Once the bubbles on top have popped, flip if needed to finish cooking the top."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "Makes about 12 crumpets 7.5cm (3 inches) across, or 16 if you make them thinner."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chilli-jam",
+   "title": "Chilli jam",
+   "source": "",
+   "time": "About 1 h 15 min",
+   "tags": [
+    "Side",
+    "Veggie",
+    "Vegan"
+   ],
+   "created": "2026-12-18T21:30:00Z",
+   "updated": "2026-12-18T21:30:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 1,
+    "unit": "batch",
+    "plural": "batches"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Jarred roasted red peppers",
+       "amt": 8,
+       "unit": "",
+       "note": "drained",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Chillies",
+       "amt": 20,
+       "unit": "",
+       "note": "adjust to how hot they are (yours weren't very hot)",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Ginger",
+       "amt": null,
+       "unit": "",
+       "note": "a finger's length, peeled and chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Garlic cloves",
+       "amt": 8,
+       "unit": "",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Cherry tomatoes",
+       "amt": 400,
+       "unit": "g",
+       "note": "1 can, the posh kind",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Granulated sugar",
+       "amt": 500,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Soft dark or light brown sugar",
+       "amt": 250,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Red wine vinegar",
+       "amt": 200,
+       "unit": "ml",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Chipotle chilli flakes",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "a good tablespoon",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Sterilise your jars before you start."
+      },
+      {
+       "t": "Whizz [8 peppers], [20 chillies], the **ginger** and [8 garlic cloves] in a food processor until finely chopped."
+      },
+      {
+       "t": "Put in a big pot with [400g cherry tomatoes], [500g granulated sugar], [250g brown sugar], [200ml red wine vinegar] and [1 tbsp chipotle chilli flakes]. Bring to the boil and skim off any scum."
+      },
+      {
+       "t": "Turn the heat down and simmer for about 50 minutes, until sticky.",
+       "up": "The 50 minutes is for {orig}. A {now} batch will take longer to get sticky, so go by how it looks.",
+       "down": "The 50 minutes is for {orig}. A {now} batch will get sticky sooner, so keep an eye on it."
+      },
+      {
+       "t": "Turn the heat down further and cook for another 10–15 minutes, stirring constantly, until it looks like thick, bubbly lava."
+      },
+      {
+       "t": "Cool slightly, then pour into the sterilised jars."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "Written up \"as far as I can remember\" in 2025. The chipotle flakes weren't in the original method, so they go in with the tomatoes here."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veg-bolognese",
+   "title": "Veg bolognese",
+   "source": "",
+   "time": "About 1 h 30 min",
+   "tags": [
+    "Main",
+    "Veggie"
+   ],
+   "created": "2026-12-18T21:30:00Z",
+   "updated": "2026-12-18T21:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Olive oil",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Soffritto",
+       "amt": 300,
+       "unit": "g",
+       "note": "ready-made, or 1 onion, 1 carrot and 1 celery stick, finely chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Garlic cloves",
+       "amt": 4,
+       "unit": "",
+       "note": "crushed",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Chestnut mushrooms",
+       "amt": 485,
+       "unit": "g",
+       "note": "finely chopped or pulsed in a food processor",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Tomato paste",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Mushroom paste",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "optional",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Red wine",
+       "amt": 375,
+       "unit": "ml",
+       "note": "half a bottle",
+       "cat": "Other",
+       "skip": false
+      },
+      {
+       "name": "Green lentils",
+       "amt": 400,
+       "unit": "g",
+       "note": "1 tin, drained",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Chopped tomatoes",
+       "amt": 400,
+       "unit": "g",
+       "note": "1 tin",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Stock cube",
+       "amt": 1,
+       "unit": "",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 300,
+       "unit": "ml",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Dark soy sauce",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Bay leaves",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Fresh rosemary",
+       "amt": 1,
+       "unit": "",
+       "note": "sprig",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Dried oregano",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Sugar",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "or 1 tbsp chilli jam",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Milk",
+       "amt": 100,
+       "unit": "ml",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Parmesan",
+       "amt": 40,
+       "unit": "g",
+       "note": "grated, plus extra to serve",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Crispy fried onions",
+       "amt": null,
+       "unit": "",
+       "note": "to serve",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Heat [2 tbsp olive oil] in a large pan over a medium heat and cook [300g soffritto] for about 10 minutes, until soft."
+      },
+      {
+       "t": "Turn the heat up, add [485g chestnut mushrooms] and cook for 10–15 minutes, stirring now and then, until their liquid has gone and they start to brown."
+      },
+      {
+       "t": "Stir in [4 garlic cloves], [2 tbsp tomato paste] and [1 tbsp mushroom paste] and cook for 2 minutes."
+      },
+      {
+       "t": "Pour in [375ml red wine] and let it bubble until reduced by about half."
+      },
+      {
+       "t": "Add [400g green lentils], [400g chopped tomatoes], the crumbled [1 stock cube] with [300ml water], [1 tbsp dark soy sauce], [2 bay leaves], [1 rosemary] sprig, [1 tsp dried oregano] and [1 tsp sugar] (or chilli jam)."
+      },
+      {
+       "t": "Simmer gently for 45 minutes to 1 hour, stirring now and then and adding a splash of water if it gets too thick."
+      },
+      {
+       "t": "Stir in [100ml milk] and simmer for 10 minutes more. Take out the bay leaves and rosemary stalk, and season."
+      },
+      {
+       "t": "Stir in [40g Parmesan] and serve with pasta, extra Parmesan and **crispy fried onions**."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "The amounts (and the parts of the method in brackets) are suggestions based on typical versions of this dish, since the original had no quantities. Adjust them to how you make it, then tap Edit to save your own."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salted-banana-cookies",
+   "title": "Salted banana cookies",
+   "source": "Justine Snacks (justinesnacks.com/brown-butter-banana-cookies)",
+   "time": "About 40 min",
+   "tags": [
+    "Baking",
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T21:30:00Z",
+   "updated": "2026-12-18T21:30:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 9,
+    "unit": "large cookie",
+    "plural": "large cookies"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Salted butter",
+       "amt": 224,
+       "unit": "g",
+       "note": "16 tbsp; half is browned",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Brown sugar",
+       "amt": 80,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "White sugar",
+       "amt": 220,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Ripe banana",
+       "amt": 110,
+       "unit": "g",
+       "note": "about 1 medium",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Ground cinnamon",
+       "amt": 0.5,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Vanilla extract",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Flour",
+       "amt": 330,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Kosher salt",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "Diamond Crystal, or ½ tsp if using table salt",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Chocolate chips or shards",
+       "amt": 113,
+       "unit": "g",
+       "note": "about 5 rows of a bar",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Flaky salt",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "for topping",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Preheat the oven to 190°C (375°F) and line a large baking sheet with baking paper."
+      },
+      {
+       "t": "Brown [112g salted butter]: melt it in a small pan over a medium-low heat, stirring now and then, until the milk solids separate and fleck the bottom. Let it fizz, still stirring, for 2–3 minutes until the solids turn golden."
+      },
+      {
+       "t": "Turn the heat to medium and stir for 1 more minute, then take off the heat and stir until it is a deep golden brown. Pour into a bowl and whisk to cool it slightly."
+      },
+      {
+       "t": "In a stand mixer, put the other [112g salted butter], the brown butter, [80g brown sugar] and [220g white sugar]. Mix with the paddle on medium for 3–4 minutes, until light and fluffy."
+      },
+      {
+       "t": "Meanwhile, mash [110g banana] with [½ tsp cinnamon] to a smooth purée with no lumps."
+      },
+      {
+       "t": "Add the banana and [1 tsp vanilla extract] to the mixer and mix on medium for 2–3 minutes, until fully combined."
+      },
+      {
+       "t": "Whisk [330g flour], [2 tsp baking powder] and [1 tsp kosher salt] together in a bowl."
+      },
+      {
+       "t": "Stop the mixer and add the dry ingredients a little at a time, mixing in with a spatula until smooth. Mix in [113g chocolate]. The dough should be fluffy."
+      },
+      {
+       "t": "Weigh the dough into 114g balls (this makes 9). For smaller cookies use 57g (18 cookies) or 64g (16 cookies) and bake 2 minutes less, or 40g and bake for 8–8½ minutes. Space them well apart on the sheet.",
+       "up": "More cookies means more trays, not a longer bake."
+      },
+      {
+       "t": "Bake 114g cookies for 13–14 minutes (your note: 11 minutes at the top of a non-fan oven for half size). Take them out while they still look slightly underdone."
+      },
+      {
+       "t": "Straight away, bang the tray on the counter a few times to flatten them, then swirl a bowl or cup around each one to make neat circles. Sprinkle with [1 tsp flaky salt]."
+      },
+      {
+       "t": "Leave to cool for 15 minutes before eating."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salted-caramel-ice-cream",
+   "title": "Salted caramel ice cream",
+   "source": "YouTube (youtu.be/mgdQ1CPASKE)",
+   "time": "About 40 min, plus chilling and churning",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T21:30:00Z",
+   "updated": "2026-12-18T21:30:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 1,
+    "unit": "batch",
+    "plural": "batches"
+   },
+   "sections": [
+    {
+     "title": "Caramel",
+     "items": [
+      {
+       "name": "Granulated sugar",
+       "amt": 175,
+       "unit": "g",
+       "note": "for the caramel",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 60,
+       "unit": "ml",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Double cream",
+       "amt": 160,
+       "unit": "ml",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Vanilla",
+       "amt": null,
+       "unit": "",
+       "note": "a splash of extract, or a pod",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Whole milk",
+       "amt": 470,
+       "unit": "ml",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Custard",
+     "items": [
+      {
+       "name": "Egg yolks",
+       "amt": 5,
+       "unit": "",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Granulated sugar",
+       "amt": 25,
+       "unit": "g",
+       "note": "for the yolks",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Salt",
+       "amt": null,
+       "unit": "",
+       "note": "to taste",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Caramel",
+     "steps": [
+      {
+       "t": "Put [175g granulated sugar] in a large saucepan and pour [60ml water] around the edges."
+      },
+      {
+       "t": "Heat without stirring. If sugar crystals form on the sides, brush them down with a wet pastry brush."
+      },
+      {
+       "t": "Meanwhile, gently heat [160ml double cream] with the **vanilla** in a small pan."
+      },
+      {
+       "t": "When the caramel is a deep brown, pour in the warm cream (it will bubble up) and stir. Then stir in [470ml whole milk]."
+      }
+     ]
+    },
+    {
+     "title": "Custard",
+     "steps": [
+      {
+       "t": "Whisk [25g granulated sugar] into [5 egg yolks]."
+      },
+      {
+       "t": "Slowly pour the milk mixture onto the yolks, whisking all the time, then pour it all back into the pan."
+      },
+      {
+       "t": "Cook gently, stirring, until it thickens and the bubbles subside, at around 80°C. Don't let it boil."
+      },
+      {
+       "t": "Season with **salt** to taste."
+      }
+     ]
+    },
+    {
+     "title": "Freezing",
+     "steps": [
+      {
+       "t": "(Suggested) Chill the custard completely, then churn in an ice cream maker following its instructions and freeze."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "Makes just under 1 litre of mixture. Your notes had an \"After frozen:\" heading with nothing under it yet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chinese-pork-belly",
+   "title": "Chinese pork belly",
+   "source": "Charles Gai",
+   "time": "About 1 h",
+   "tags": [
+    "Main"
+   ],
+   "created": "2026-12-18T21:30:00Z",
+   "updated": "2026-12-18T21:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 4
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Pork belly",
+       "amt": 600,
+       "unit": "g",
+       "note": "skin on",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Chinese cooking wine",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "Shaoxing, for boiling the pork",
+       "cat": "Other",
+       "skip": false
+      },
+      {
+       "name": "Neutral oil",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Sugar",
+       "amt": 20,
+       "unit": "g",
+       "note": "red (brown) or rock sugar",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Bay leaves",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Star anise",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Cinnamon stick",
+       "amt": 1,
+       "unit": "",
+       "note": "small",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Sichuan peppercorns",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Ginger",
+       "amt": null,
+       "unit": "",
+       "note": "about 5 slices",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Garlic cloves",
+       "amt": 3,
+       "unit": "",
+       "note": "lightly crushed",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Orange peel",
+       "amt": null,
+       "unit": "",
+       "note": "a strip, optional",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Light soy sauce",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Dark soy sauce",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Boiling water",
+       "amt": 300,
+       "unit": "ml",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Pak choi",
+       "amt": 4,
+       "unit": "",
+       "note": "heads",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Cornflour",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "mixed with 1 tbsp cold water",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Put [600g pork belly] in a pan of water with [2 tbsp Chinese cooking wine]. Bring to the boil (and simmer for about 5 minutes), then drain."
+      },
+      {
+       "t": "Cut into cubes (about 3cm)."
+      },
+      {
+       "t": "Heat [1 tbsp oil] in a wok and add [20g sugar]. (Stir until it melts and turns amber.)"
+      },
+      {
+       "t": "Add the pork and stir to coat and brown."
+      },
+      {
+       "t": "Add [2 bay leaves], [2 star anise], [1 cinnamon stick], [1 tsp Sichuan peppercorns], the **ginger**, [3 garlic cloves] and the **orange peel** if using."
+      },
+      {
+       "t": "Add [2 tbsp light soy sauce] and [1 tbsp dark soy sauce]."
+      },
+      {
+       "t": "Reduce the liquid slightly."
+      },
+      {
+       "t": "Put in a pressure cooker with [300ml boiling water] (about 25–30 minutes at high pressure), or slow cook (3–4 hours on low) until tender."
+      },
+      {
+       "t": "Separate the leaves of [4 pak choi] and boil (for 1–2 minutes), then drain."
+      },
+      {
+       "t": "Simmer the pork sauce down (until glossy)."
+      },
+      {
+       "t": "Thicken with [1 tsp cornflour] mixed with 1 tbsp cold water."
+      },
+      {
+       "t": "Add a little extra garlic if you like (your note: \"add garlic?\"). Serve with the pak choi."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "The amounts (and the parts of the method in brackets) are suggestions based on typical versions of this dish, since the original had no quantities. Adjust them to how you make it, then tap Edit to save your own."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "focaccia",
+   "title": "Focaccia",
+   "source": "",
+   "time": "About 2 h 30 min, plus 24 h in the fridge",
+   "tags": [
+    "Bread",
+    "Baking",
+    "Veggie",
+    "Vegan"
+   ],
+   "created": "2026-12-18T21:30:00Z",
+   "updated": "2026-12-18T21:30:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 1,
+    "unit": "tray",
+    "plural": "trays"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Warm water",
+       "amt": 400,
+       "unit": "g",
+       "note": "plus 10–20g if needed",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Salt",
+       "amt": 12,
+       "unit": "g",
+       "note": "about 2 tsp",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Extra virgin olive oil",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "plus more for the tray and top",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Yeast",
+       "amt": 7,
+       "unit": "g",
+       "note": "2 tsp",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "00 flour",
+       "amt": 330,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Strong bread flour",
+       "amt": 170,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Toppings",
+       "amt": null,
+       "unit": "",
+       "note": "your choice",
+       "cat": "Other",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Day 1",
+     "steps": [
+      {
+       "t": "Mix [400g warm water] with [7g yeast]."
+      },
+      {
+       "t": "In a separate bowl, mix [330g 00 flour] and [170g strong bread flour] with [12g salt]."
+      },
+      {
+       "t": "Combine the wet and dry with [1 tbsp extra virgin olive oil] using a spoon, until mixed. Rest for 30 minutes."
+      },
+      {
+       "t": "Do this 2–3 times: 4 stretch and folds, then rest covered for 30 minutes at room temperature."
+      },
+      {
+       "t": "Leave in the fridge for 24 hours."
+      }
+     ]
+    },
+    {
+     "title": "Day 2",
+     "steps": [
+      {
+       "t": "Do a few light stretch and folds."
+      },
+      {
+       "t": "Oil a baking tray and transfer the dough. Leave to prove, covered, at room temperature for 1 hour.",
+       "up": "The tray is for {orig}. For {now} use a bigger tray or two.",
+       "down": "For {now} use a smaller tray."
+      },
+      {
+       "t": "Preheat a fan oven to 200°C."
+      },
+      {
+       "t": "Drizzle oil over the top and poke dimples all over with your fingers. Add your **toppings**."
+      },
+      {
+       "t": "Bake for 20–22 minutes.",
+       "up": "This time is for {orig}. A thicker focaccia may need a few minutes longer.",
+       "down": "This time is for {orig}. A thinner focaccia may need a few minutes less."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oyakodon",
+   "title": "Oyakodon",
+   "source": "Charles Gai",
+   "time": "About 30 min",
+   "tags": [
+    "Main"
+   ],
+   "created": "2026-12-18T21:30:00Z",
+   "updated": "2026-12-18T21:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 2
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Chicken thighs",
+       "amt": 300,
+       "unit": "g",
+       "note": "ideally skin-on; breast works too",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Neutral oil",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Salt and pepper",
+       "amt": null,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Eggs",
+       "amt": 3,
+       "unit": "",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Sugar",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "plus a pinch for the eggs",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Onion",
+       "amt": 0.5,
+       "unit": "",
+       "note": "sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Dashi",
+       "amt": 120,
+       "unit": "ml",
+       "note": "instant dashi works",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Tsuyu",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "bonito soy sauce",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Soy sauce",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Mirin",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Steamed rice",
+       "amt": null,
+       "unit": "",
+       "note": "to serve",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Sashimi salt",
+       "amt": null,
+       "unit": "",
+       "note": "to finish",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Cut [300g chicken] into bite-sized pieces."
+      },
+      {
+       "t": "For thighs, fry skin-side down in [1 tbsp oil] with salt and pepper until golden and crispy, then add a splash of boiling water. For breast, cook covered in boiling water and skim off the white bits."
+      },
+      {
+       "t": "Beat [3 eggs] with a pinch of salt and sugar."
+      },
+      {
+       "t": "Add [½ onion] to the chicken."
+      },
+      {
+       "t": "Add [120ml dashi], [1 tbsp tsuyu], [1 tbsp soy sauce], [2 tbsp mirin] and [1 tsp sugar]. If you need to, use teriyaki sauce in place of all of these."
+      },
+      {
+       "t": "Boil down for 10–20 minutes."
+      },
+      {
+       "t": "Pour in half the egg and stir through."
+      },
+      {
+       "t": "Add the rest, stir and serve (over rice, while the egg is still soft)."
+      },
+      {
+       "t": "Finish with **sashimi salt**."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "The amounts (and the parts of the method in brackets) are suggestions based on typical versions of this dish, since the original had no quantities. Adjust them to how you make it, then tap Edit to save your own."
       }
      ]
     }
