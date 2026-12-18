@@ -445,100 +445,59 @@ textarea.inp{height:auto;min-height:220px;padding:12px 14px;line-height:1.5;resi
     }).join('');
   }
 
-  /* ---------- Starting recipes ---------- */
-  function seed() {
-    var now = new Date().toISOString();
-    return { version: 1, recipes: [
-      {
-        id: 'sourdough', title: 'Sourdough loaf', source: '', time: 'About 24 h, with two overnight rests', tags: ['Bread', 'Veggie', 'Vegan'],
-        created: now, updated: now,
-        scale: { kind: 'weight', base: 819, label: 'Loaf size (dough weight)' },
-        sections: [
-          { title: 'Levain', items: [
-            { name: 'Starter', amt: 20, unit: 'g', note: 'discard the rest', cat: 'Other', skip: true },
-            { name: 'White flour', amt: 50, unit: 'g', note: '', cat: 'Flour and grains', skip: false },
-            { name: 'Water', amt: 50, unit: 'g', note: 'at ~25°C', cat: 'Other', skip: true }
-          ] },
-          { title: 'Dough', items: [
-            { name: 'Very strong bread flour', amt: 300, unit: 'g', note: 'Tesco Finest', cat: 'Flour and grains', skip: false },
-            { name: 'Country grain flour', amt: 60, unit: 'g', note: "Allinson's", cat: 'Flour and grains', skip: false },
-            { name: 'Spelt flour', amt: 40, unit: 'g', note: 'Doves Farm', cat: 'Flour and grains', skip: false },
-            { name: 'Rye flour', amt: 20, unit: 'g', note: 'Doves Farm', cat: 'Flour and grains', skip: false },
-            { name: 'Water', amt: 270, unit: 'g', note: 'at ~27°C', cat: 'Other', skip: true },
-            { name: 'Held-back water', amt: 20, unit: 'g', note: 'added with the salt', cat: 'Other', skip: true },
-            { name: 'Levain', amt: 100, unit: 'g', note: 'from above', cat: 'Other', skip: true },
-            { name: 'Fine salt', amt: 9, unit: 'g', note: '', cat: 'Herbs and spices', skip: false }
-          ] }
-        ],
-        groups: [
-          { title: 'Night before', steps: [
-            { t: 'Make the levain: mix [20g starter] with [50g white flour] and [50g water] at ~25°C. Leave in the cupboard overnight.' }
-          ] },
-          { title: 'Day 1, morning', steps: [
-            { t: 'The **levain** should be ready. Take out [100g levain], then feed what is left and put it back in the fridge as your **starter**.' },
-            { t: 'Mix [300g bread flour], [60g country grain], [40g spelt] and [20g rye] with [270g water] at 27°C and [100g levain]. Rest 30 min.' },
-            { t: 'Add [9g salt] and [10g water] from the held-back water. Mix for a long time until firm.' },
-            { t: 'Shape into a rough ball on the counter using a card scraper. Bulk ferment at 26°C in a bowl with the lid on.' },
-            { t: 'Bulk is done at a 60–75% rise, when the dough is domed and bubbly. Pre-shape into a loose round and rest 20–30 min.' },
-            { t: 'Final shape into a tight round. Put it seam up into a floured banneton, cover with a plastic bag and refrigerate overnight.',
-              up: 'The banneton size is for an {orig} loaf. A {now} loaf may need a bigger one.', down: 'The banneton size is for an {orig} loaf. A {now} loaf may need a smaller one.' }
-          ] },
-          { title: 'Day 2, morning', steps: [
-            { t: 'Preheat the Dutch oven with its lid at 250°C for 45–60 min.' },
-            { t: 'Put the dough in straight from the fridge, dust with **flour** and score.' },
-            { t: 'Bake with the lid on for 20 min at 250°C, then lid off for 20–25 min at 230°C.',
-              up: 'These times are for an {orig} loaf. A {now} loaf will need a longer bake.', down: 'These times are for an {orig} loaf. A {now} loaf will need a shorter bake.' },
-            { t: 'Cool for at least 1.5–2 h before cutting.' }
-          ] }
-        ]
-      },
-      {
-        id: 'banana-bread', title: 'Banana bread', source: 'Cookidoo (Thermomix)', time: 'About 1 h 10 min', tags: ['Dessert', 'Veggie'],
-        created: now, updated: now,
-        scale: { kind: 'count', base: 1, unit: 'loaf', plural: 'loaves' },
-        sections: [
-          { title: '', items: [
-            { name: 'Unsalted butter', amt: 130, unit: 'g', note: 'softened, plus extra for greasing', cat: 'Dairy and eggs', skip: false },
-            { name: 'Ripe bananas', amt: 350, unit: 'g', note: 'about {4}, cut into pieces', cat: 'Fruit and veg', skip: false },
-            { name: 'Caster sugar', amt: 150, unit: 'g', note: '', cat: 'Baking and cupboard', skip: false },
-            { name: 'Eggs', amt: 2, unit: '', note: '', cat: 'Dairy and eggs', skip: false },
-            { name: 'Plain flour', amt: 220, unit: 'g', note: '', cat: 'Flour and grains', skip: false },
-            { name: 'Baking powder', amt: 2, unit: 'tsp', note: '', cat: 'Baking and cupboard', skip: false },
-            { name: 'Salt', amt: 1, unit: 'pinch', note: '', cat: 'Herbs and spices', skip: false },
-            { name: 'Bicarbonate of soda', amt: 1, unit: 'tsp', note: '', cat: 'Baking and cupboard', skip: false },
-            { name: 'Buttermilk', amt: 100, unit: 'g', note: '', cat: 'Dairy and eggs', skip: false },
-            { name: 'Natural vanilla extract', amt: 2, unit: 'tsp', note: '', cat: 'Baking and cupboard', skip: false }
-          ] }
-        ],
-        groups: [
-          { title: 'Prepare', steps: [
-            { t: 'Preheat the oven to 180°C. Grease a deep-sided loaf tin (25 × 10 × 11 cm) with **butter** and set aside.',
-              up: 'This tin size is for {orig}. For {now} you will need a bigger tin, or two tins.', down: 'This tin size is for {orig}. For {now} use a smaller tin.' }
-          ] },
-          { title: 'Mix', steps: [
-            { t: 'Put [350g ripe bananas] in the mixing bowl and mash 5 sec/speed 6.' },
-            { t: 'Add [130g unsalted butter] and [150g caster sugar] and mix 20 sec/speed 4. Scrape down the sides of the bowl with a spatula.' },
-            { t: 'Add [2 eggs] and mix 10 sec/speed 4.' },
-            { t: 'Add [220g plain flour], [2 tsp baking powder], [1 pinch salt], [1 tsp bicarbonate of soda], [100g buttermilk] and [2 tsp vanilla extract], then combine 20 sec/speed 4.' }
-          ] },
-          { title: 'Bake', steps: [
-            { t: 'Pour into the loaf tin and bake for 50–60 min at 180°C, until a wooden skewer inserted into the centre comes out clean.',
-              up: 'This time is for {orig}. A bigger loaf will take longer, so go by the skewer test.', down: 'This time is for {orig}. A smaller loaf will take less time, so start checking early with a skewer.' }
-          ] }
-        ]
-      }
-    ] };
-  }
-
   /* ---------- Saving ---------- */
   var storageOK = true, data;
+  function sameRecipe(a, b) {
+    var pick = function (r) { return JSON.stringify([r.title, r.source, r.time, r.tags, r.scale, r.sections, r.groups]); };
+    return pick(a) === pick(b);
+  }
+  function mergeBundle(d, b) {
+    var added = 0, changed = 0;
+    if (!b || !b.recipes) return [0, 0];
+    var seen = d.bundleSeen || (d.bundleSeen = {});
+    (b.recipes || []).forEach(function (r) {
+      var idx = -1, i;
+      for (i = 0; i < d.recipes.length; i++) { if (d.recipes[i].id === r.id) idx = i; }
+      var local = idx > -1 ? d.recipes[idx] : null;
+      if (!seen.hasOwnProperty(r.id)) {
+        if (local) { if (sameRecipe(local, r)) local.updated = r.updated; }
+        else if (!d.recipes.some(function (x) { return x.title.toLowerCase() === r.title.toLowerCase(); })) { d.recipes.push(copy(r)); added++; }
+      } else if (seen[r.id] !== r.updated && local && local.updated === seen[r.id]) {
+        d.recipes[idx] = copy(r); changed++;
+      }
+      seen[r.id] = r.updated;
+    });
+    return [added, changed];
+  }
   function load() {
-    var raw = null;
+    var raw = null, d = null;
     try { raw = window.localStorage.getItem(STORE_KEY); } catch (e) { storageOK = false; }
-    if (raw) { try { var d = JSON.parse(raw); if (d && d.recipes) return d; } catch (e2) {} }
-    var s = seed();
-    persist(s, true);
-    return s;
+    if (raw) { try { d = JSON.parse(raw); } catch (e2) { d = null; } }
+    if (!d || !d.recipes) d = { version: 1, recipes: [] };
+    return d;
+  }
+  /* Reads recipes.json from the same folder as the app and adds anything new */
+  var lastFetch = 0;
+  function fetchRecipes(manual) {
+    if (!manual && Date.now() - lastFetch < 60000) return;
+    lastFetch = Date.now();
+    var x;
+    try { x = new XMLHttpRequest(); x.open('GET', 'recipes.json?t=' + Date.now(), true); } catch (e) { if (manual) toast('Could not check for recipes'); return; }
+    x.onreadystatechange = function () {
+      if (x.readyState !== 4) return;
+      if (x.status !== 200 && x.status !== 0) { if (manual) toast('No recipes file found'); return; }
+      var b; try { b = JSON.parse(x.responseText); } catch (e) { if (manual) toast('The recipes file could not be read'); return; }
+      var res = mergeBundle(data, b);
+      if (!res[0] && !res[1]) { persist(null, true); if (manual) toast('No new recipes'); return; }
+      persist();
+      var msg = [];
+      if (res[0]) msg.push('Added ' + res[0] + ' new recipe' + (res[0] === 1 ? '' : 's'));
+      if (res[1]) msg.push('updated ' + res[1]);
+      toast(cap(msg.join(', ')));
+      if (S.view === 'library') { $('chips').innerHTML = chipsHtml(); refreshResults(); }
+    };
+    x.onerror = function () { if (manual) toast('Could not check for recipes. Are you online?'); };
+    try { x.send(); } catch (e2) {}
   }
   function persist(d, quiet) {
     try {
@@ -615,7 +574,7 @@ textarea.inp{height:auto;min-height:220px;padding:12px 14px;line-height:1.5;resi
       '<input class="grow" type="search" id="q" data-input="q" value="' + esc(S.q) + '" placeholder="Search by name, ingredient or tag" autocomplete="off" autocorrect="off"></label>';
     h += '<div class="row wrapf" id="chips">' + chipsHtml() + '</div>';
     h += '<div id="results">' + resultsHtml() + '</div>';
-    if (!S.selecting) h += '<p class="mt24"><button class="link" data-act="backup" style="padding:0;font-size:16px">Back up or restore recipes</button></p>';
+    if (!S.selecting) h += '<p class="mt24"><button class="link mr10" data-act="fetch" style="padding:0;font-size:16px">Check for new recipes</button> <span class="muted">·</span> <button class="link" data-act="backup" style="padding:0 0 0 10px;font-size:16px">Back up or restore</button></p>';
     h += '</div>';
     if (S.selecting) h += '<div class="bar"><div class="in row between"><span id="selcount">' + selLabel() + '</span><button class="btn" data-act="make-list">Make shopping list</button></div></div>';
     return h;
@@ -999,6 +958,7 @@ textarea.inp{height:auto;min-height:220px;padding:12px 14px;line-height:1.5;resi
       case 'stext': S.shop.text = !S.shop.text; render(); break;
       case 'selectall': selectAll(v); break;
       case 'backup': go('backup'); break;
+      case 'fetch': fetchRecipes(true); break;
       case 'restore-add':
         var add = readBackup(); if (!add) break;
         var have = {}, n = 0;
@@ -1032,9 +992,12 @@ textarea.inp{height:auto;min-height:220px;padding:12px 14px;line-height:1.5;resi
 
   /* ---------- Start ---------- */
   window.RecipeApp = { parseIngredients: parseIngredients, parseMethod: parseMethod, autoLink: autoLink, stepPlain: stepPlain, amountText: amountText,
-    fracStr: fracStr, parseLead: parseLead, guessCat: guessCat, ingredientsToText: ingredientsToText, methodToText: methodToText, seed: seed, sizeText: sizeText };
+    fracStr: fracStr, parseLead: parseLead, guessCat: guessCat, ingredientsToText: ingredientsToText, methodToText: methodToText, sizeText: sizeText, mergeBundle: mergeBundle };
   data = load();
   render();
+  fetchRecipes();
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) fetchRecipes(); });
+  window.addEventListener('pageshow', function (e) { if (e.persisted) fetchRecipes(); });
 })();
 </script>
 </body>

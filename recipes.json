@@ -1,0 +1,3265 @@
+{
+ "version": 1,
+ "recipes": [
+  {
+   "id": "sourdough",
+   "title": "Sourdough loaf",
+   "source": "",
+   "time": "About 24 h, with two overnight rests",
+   "tags": [
+    "Bread",
+    "Veggie",
+    "Vegan"
+   ],
+   "created": "2026-12-18T19:00:00.000Z",
+   "updated": "2026-12-18T19:00:00.000Z",
+   "scale": {
+    "kind": "weight",
+    "base": 819,
+    "label": "Loaf size (dough weight)"
+   },
+   "sections": [
+    {
+     "title": "Levain",
+     "items": [
+      {
+       "name": "Starter",
+       "amt": 20,
+       "unit": "g",
+       "note": "discard the rest",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "White flour",
+       "amt": 50,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 50,
+       "unit": "g",
+       "note": "at ~25°C",
+       "cat": "Other",
+       "skip": true
+      }
+     ]
+    },
+    {
+     "title": "Dough",
+     "items": [
+      {
+       "name": "Very strong bread flour",
+       "amt": 300,
+       "unit": "g",
+       "note": "Tesco Finest",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Country grain flour",
+       "amt": 60,
+       "unit": "g",
+       "note": "Allinson's",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Spelt flour",
+       "amt": 40,
+       "unit": "g",
+       "note": "Doves Farm",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Rye flour",
+       "amt": 20,
+       "unit": "g",
+       "note": "Doves Farm",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 270,
+       "unit": "g",
+       "note": "at ~27°C",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Held-back water",
+       "amt": 20,
+       "unit": "g",
+       "note": "added with the salt",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Levain",
+       "amt": 100,
+       "unit": "g",
+       "note": "from above",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Fine salt",
+       "amt": 9,
+       "unit": "g",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Night before",
+     "steps": [
+      {
+       "t": "Make the levain: mix [20g starter] with [50g white flour] and [50g water] at ~25°C. Leave in the cupboard overnight."
+      }
+     ]
+    },
+    {
+     "title": "Day 1, morning",
+     "steps": [
+      {
+       "t": "The **levain** should be ready. Take out [100g levain], then feed what is left and put it back in the fridge as your **starter**."
+      },
+      {
+       "t": "Mix [300g bread flour], [60g country grain], [40g spelt] and [20g rye] with [270g water] at 27°C and [100g levain]. Rest 30 min."
+      },
+      {
+       "t": "Add [9g salt] and [10g water] from the held-back water. Mix for a long time until firm."
+      },
+      {
+       "t": "Shape into a rough ball on the counter using a card scraper. Bulk ferment at 26°C in a bowl with the lid on."
+      },
+      {
+       "t": "Bulk is done at a 60–75% rise, when the dough is domed and bubbly. Pre-shape into a loose round and rest 20–30 min."
+      },
+      {
+       "t": "Final shape into a tight round. Put it seam up into a floured banneton, cover with a plastic bag and refrigerate overnight.",
+       "up": "The banneton size is for an {orig} loaf. A {now} loaf may need a bigger one.",
+       "down": "The banneton size is for an {orig} loaf. A {now} loaf may need a smaller one."
+      }
+     ]
+    },
+    {
+     "title": "Day 2, morning",
+     "steps": [
+      {
+       "t": "Preheat the Dutch oven with its lid at 250°C for 45–60 min."
+      },
+      {
+       "t": "Put the dough in straight from the fridge, dust with **flour** and score."
+      },
+      {
+       "t": "Bake with the lid on for 20 min at 250°C, then lid off for 20–25 min at 230°C.",
+       "up": "These times are for an {orig} loaf. A {now} loaf will need a longer bake.",
+       "down": "These times are for an {orig} loaf. A {now} loaf will need a shorter bake."
+      },
+      {
+       "t": "Cool for at least 1.5–2 h before cutting."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "banana-bread",
+   "title": "Banana bread",
+   "source": "Cookidoo (Thermomix)",
+   "time": "About 1 h 10 min",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T19:00:00.000Z",
+   "updated": "2026-12-18T19:00:00.000Z",
+   "scale": {
+    "kind": "count",
+    "base": 1,
+    "unit": "loaf",
+    "plural": "loaves"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Unsalted butter",
+       "amt": 130,
+       "unit": "g",
+       "note": "softened, plus extra for greasing",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Ripe bananas",
+       "amt": 350,
+       "unit": "g",
+       "note": "about {4}, cut into pieces",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Caster sugar",
+       "amt": 150,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Eggs",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Plain flour",
+       "amt": 220,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Salt",
+       "amt": 1,
+       "unit": "pinch",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Bicarbonate of soda",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Buttermilk",
+       "amt": 100,
+       "unit": "g",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Natural vanilla extract",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Prepare",
+     "steps": [
+      {
+       "t": "Preheat the oven to 180°C. Grease a deep-sided loaf tin (25 × 10 × 11 cm) with **butter** and set aside.",
+       "up": "This tin size is for {orig}. For {now} you will need a bigger tin, or two tins.",
+       "down": "This tin size is for {orig}. For {now} use a smaller tin."
+      }
+     ]
+    },
+    {
+     "title": "Mix",
+     "steps": [
+      {
+       "t": "Put [350g ripe bananas] in the mixing bowl and mash 5 sec/speed 6."
+      },
+      {
+       "t": "Add [130g unsalted butter] and [150g caster sugar] and mix 20 sec/speed 4. Scrape down the sides of the bowl with a spatula."
+      },
+      {
+       "t": "Add [2 eggs] and mix 10 sec/speed 4."
+      },
+      {
+       "t": "Add [220g plain flour], [2 tsp baking powder], [1 pinch salt], [1 tsp bicarbonate of soda], [100g buttermilk] and [2 tsp vanilla extract], then combine 20 sec/speed 4."
+      }
+     ]
+    },
+    {
+     "title": "Bake",
+     "steps": [
+      {
+       "t": "Pour into the loaf tin and bake for 50–60 min at 180°C, until a wooden skewer inserted into the centre comes out clean.",
+       "up": "This time is for {orig}. A bigger loaf will take longer, so go by the skewer test.",
+       "down": "This time is for {orig}. A smaller loaf will take less time, so start checking early with a skewer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passion-fruit-and-lime-curd",
+   "title": "Passion fruit and lime curd",
+   "source": "",
+   "time": "About 20 min",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "weight",
+    "base": 340,
+    "label": "Makes (weight)"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Eggs",
+       "amt": 2,
+       "unit": "",
+       "note": "lightly beaten",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Passion fruit pulp",
+       "amt": 125,
+       "unit": "ml",
+       "note": "about {4} fruits",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Lime",
+       "amt": 1,
+       "unit": "",
+       "note": "finely grated zest and juice",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Caster sugar",
+       "amt": 80,
+       "unit": "g",
+       "note": "your note: LESS!",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Unsalted butter",
+       "amt": 60,
+       "unit": "g",
+       "note": "diced and softened",
+       "cat": "Dairy and eggs",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Make sure the **butter** is at room temperature before you start."
+      },
+      {
+       "t": "Put [2 eggs], [125ml passion fruit pulp], the zest and juice of [1 lime] and [80g caster sugar] in a bowl set over a pan of simmering water."
+      },
+      {
+       "t": "Stir continuously with a wooden spoon for 12 minutes, until the mixture becomes thick.",
+       "up": "The 12 minutes is for {orig}. A {now} batch will take longer to thicken, so go by how thick it is.",
+       "down": "The 12 minutes is for {orig}. A {now} batch may thicken sooner, so keep an eye on it."
+      },
+      {
+       "t": "Take off the heat and whisk in [60g unsalted butter]. Leave to cool."
+      },
+      {
+       "t": "Eat straight away, or spoon into a sterilised jar while still hot and seal. It keeps in the fridge for up to a week."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "You circled ×2 next to the amount this makes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cranberry-and-orange-relish",
+   "title": "Cranberry and orange relish",
+   "source": "",
+   "time": "About 15 min",
+   "tags": [
+    "Side",
+    "Veggie",
+    "Christmas"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 8
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Fresh cranberries",
+       "amt": 450,
+       "unit": "g",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Orange",
+       "amt": 1,
+       "unit": "",
+       "note": "zest and juice",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Cinnamon stick",
+       "amt": null,
+       "unit": "",
+       "note": "a piece",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Sugar",
+       "amt": 75,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Cloves",
+       "amt": 4,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Ground ginger",
+       "amt": 0.5,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Port",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Other",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Mince [450g cranberries] finely and put them in a saucepan."
+      },
+      {
+       "t": "Remove the outer zest of [1 orange] (a potato peeler works well) and cut it into very thin strips."
+      },
+      {
+       "t": "Add the strips of zest and the orange juice to the cranberries, followed by the **cinnamon stick**, [4 cloves], [½ tsp ginger] and [75g sugar]."
+      },
+      {
+       "t": "Bring to the boil, put a lid on and cook gently for about 5 minutes."
+      },
+      {
+       "t": "Take the pan off the heat and stir in [2 tbsp port]."
+      },
+      {
+       "t": "Pour everything into a serving bowl, cover it and leave… (the rest of this step was cut off in the photo, so check the book)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gochujang-mac-and-cheese",
+   "title": "Gochujang mac and cheese",
+   "source": "thelittlelondonvegan (Instagram)",
+   "time": "About 35 min",
+   "tags": [
+    "Main",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 1,
+    "unit": "dish",
+    "plural": "dishes"
+   },
+   "sections": [
+    {
+     "title": "Sauce and pasta",
+     "items": [
+      {
+       "name": "Neutral oil",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 4,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Flour",
+       "amt": 4,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Mustard",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Gochujang",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "or 3–4 if you like it punchy",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Milk",
+       "amt": 500,
+       "unit": "ml",
+       "note": "oat milk works",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Spring onion",
+       "amt": 1,
+       "unit": "",
+       "note": "white and green parts used separately",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Minced garlic",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Miso paste",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Cream cheese",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Macaroni",
+       "amt": 500,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Cheddar",
+       "amt": 350,
+       "unit": "g",
+       "note": "extra mature, grated",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Nutritional yeast",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Topping",
+     "items": [
+      {
+       "name": "Cheddar",
+       "amt": null,
+       "unit": "",
+       "note": "extra, for topping",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Crispy fried onions",
+       "amt": null,
+       "unit": "",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Chilli oil",
+       "amt": null,
+       "unit": "",
+       "note": "optional",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Cook [500g macaroni] following the packet instructions."
+      },
+      {
+       "t": "Meanwhile, cook the white part of [1 spring onion] and [2 tsp minced garlic] in a frying pan over a medium heat for a few minutes, then set aside."
+      },
+      {
+       "t": "Melt [4 tbsp butter] in a pan over a medium heat."
+      },
+      {
+       "t": "Add [4 tbsp flour] and keep stirring. It will get quite thick."
+      },
+      {
+       "t": "Slowly add [500ml milk], whisking as you go until smooth."
+      },
+      {
+       "t": "Add [1 tbsp cream cheese], [1 tsp mustard], [1 tsp miso paste] and [2 tbsp gochujang]."
+      },
+      {
+       "t": "Add [350g cheddar] slowly, stirring all the time."
+      },
+      {
+       "t": "Add the cooked pasta, [2 tbsp nutritional yeast], and the spring onion and garlic. Mix it all together."
+      },
+      {
+       "t": "Put the mixture in an ovenproof dish and top with extra **cheese** and crumbled **crispy fried onions**."
+      },
+      {
+       "t": "Bake for 13–15 minutes at 210°C.",
+       "up": "This time is for {orig}. A bigger dish may need a little longer.",
+       "down": "This time is for {orig}. A smaller dish may need a little less."
+      },
+      {
+       "t": "Top with the green part of the **spring onion** and a little **chilli oil** if you like, and serve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "basic-pancakes",
+   "title": "Basic pancakes",
+   "source": "",
+   "time": "About 30 min",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 10,
+    "unit": "pancake",
+    "plural": "pancakes"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Plain flour",
+       "amt": 110,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Salt",
+       "amt": 1,
+       "unit": "pinch",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Large eggs",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Milk",
+       "amt": 200,
+       "unit": "ml",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 75,
+       "unit": "ml",
+       "note": "mixed with the milk",
+       "cat": "Other",
+       "skip": true
+      },
+      {
+       "name": "Melted butter",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": null,
+       "unit": "",
+       "note": "a little extra, for cooking",
+       "cat": "Dairy and eggs",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Batter",
+     "steps": [
+      {
+       "t": "Sieve [110g plain flour] and [1 pinch salt] into a large mixing bowl, holding the sieve up high to air the flour."
+      },
+      {
+       "t": "Make a well in the centre and break in [2 eggs]. Start whisking the eggs, drawing in flour from around the edges as you go."
+      },
+      {
+       "t": "Mix [200ml milk] with [75ml water], then add it a little at a time, still whisking. Ignore any lumps; they will go."
+      },
+      {
+       "t": "Scrape any stray flour from the sides of the bowl with a rubber spatula, then whisk again until the batter is smooth and like thin cream."
+      }
+     ]
+    },
+    {
+     "title": "Cooking",
+     "steps": [
+      {
+       "t": "When you are ready to cook, stir [2 tbsp melted butter] into the batter."
+      },
+      {
+       "t": "Melt about a teaspoon of **butter** in a heavy frying pan, no more than 18cm across the base. Swirl it round, then tip the excess onto a saucer."
+      },
+      {
+       "t": "Get the pan really hot, then turn the heat down to medium. Do a test pancake to check the amount of batter: about 2 tablespoons is right."
+      },
+      {
+       "t": "Tip the pan from side to side so the batter coats the base. Cook for about half a minute, until tinged gold underneath. A thin pancake does not need turning."
+      },
+      {
+       "t": "Slide onto a warm plate, cover with foil and keep warm over a pan of simmering water. Regrease and reheat the pan before each pancake."
+      }
+     ]
+    },
+    {
+     "title": "To serve",
+     "steps": [
+      {
+       "t": "Lemon pancakes: sprinkle each pancake with freshly squeezed **lemon juice** and **caster sugar**, fold into triangles, and serve with more juice and lemon wedges."
+      },
+      {
+       "t": "Strawberry jam pancakes: put a dessertspoon of warmed **strawberry jam** in the centre of each, roll up with the ends tucked in like a parcel, and serve with pouring cream."
+      }
+     ]
+    },
+    {
+     "title": "Your notes",
+     "steps": [
+      {
+       "t": "The book says this makes 12–14. Your note says 10, so the recipe is set to 10."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noodles-in-cold-bean-soup-kong-guksu",
+   "title": "Noodles in cold bean soup (Kong guksu)",
+   "source": "",
+   "time": "Overnight rest, then about 30 min",
+   "tags": [
+    "Soup",
+    "Main",
+    "Veggie",
+    "Vegan"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 2
+   },
+   "sections": [
+    {
+     "title": "Soup",
+     "items": [
+      {
+       "name": "Silken tofu",
+       "amt": 360,
+       "unit": "g",
+       "note": "yeon dubu",
+       "cat": "Other",
+       "skip": false
+      },
+      {
+       "name": "Cans black beans",
+       "amt": 2,
+       "unit": "",
+       "note": "organic, 400g each, no added salt or sugar, drained",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Toasted pine nuts",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Sea salt",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Unsweetened soy milk",
+       "amt": 200,
+       "unit": "ml",
+       "note": "optional",
+       "cat": "Dairy and eggs",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Noodles",
+     "items": [
+      {
+       "name": "Plain or strong flour",
+       "amt": 500,
+       "unit": "g",
+       "note": "plus extra for dusting",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Sea salt",
+       "amt": 0.5,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 240,
+       "unit": "ml",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      }
+     ]
+    },
+    {
+     "title": "To serve",
+     "items": [
+      {
+       "name": "Golden beetroot",
+       "amt": 1,
+       "unit": "",
+       "note": "thinly sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Purple kohlrabi",
+       "amt": 0.5,
+       "unit": "",
+       "note": "thinly sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Cucumber",
+       "amt": 0.5,
+       "unit": "",
+       "note": "julienned",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Edamame beans",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "pods and skins removed",
+       "cat": "Other",
+       "skip": false
+      },
+      {
+       "name": "Toasted pine nuts",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Black sesame seeds",
+       "amt": null,
+       "unit": "",
+       "note": "a sprinkle",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Day before",
+     "steps": [
+      {
+       "t": "For the noodles, mix [500g flour] and [½ tsp sea salt] with [240ml water] in a large bowl until a dough forms."
+      },
+      {
+       "t": "Knead on a clean surface for 10 minutes. The dough should feel very tough and lift off the surface easily without sticking."
+      },
+      {
+       "t": "Wrap in cling film and rest in the fridge overnight."
+      }
+     ]
+    },
+    {
+     "title": "On the day",
+     "steps": [
+      {
+       "t": "For the soup, blend [360g silken tofu], [2 cans black beans], [1 tbsp toasted pine nuts] and [2 tsp sea salt] until smooth. For a thinner soup, add [200ml soy milk]. Chill in the fridge."
+      },
+      {
+       "t": "Roll the dough into a thin sheet on a floured surface. Dust well with flour, roll it up and slice into 5mm noodles. Unfold them and shake off the excess flour."
+      },
+      {
+       "t": "Bring a large pan of salted water to the boil over a medium-high heat. Add the noodles and stir straight away with chopsticks or tongs so they do not stick. Cook for 3–4 minutes, until they float."
+      },
+      {
+       "t": "Drain in a colander and rinse quickly with cold water."
+      },
+      {
+       "t": "Divide the noodles between bowls, pour in the chilled soup and top with [1 golden beetroot], [½ purple kohlrabi], [½ cucumber], [1 tbsp edamame beans], [2 tsp toasted pine nuts] and **black sesame seeds**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "granny-gee-s-coffee-kisses",
+   "title": "Granny Gee's coffee kisses",
+   "source": "Granny Gee",
+   "time": "About 30 min",
+   "tags": [
+    "Baking"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "count",
+    "base": 12,
+    "unit": "kiss",
+    "plural": "kisses"
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Self-raising flour",
+       "amt": 175,
+       "unit": "g",
+       "note": "6 oz",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Margarine or butter",
+       "amt": 75,
+       "unit": "g",
+       "note": "3 oz",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Caster sugar",
+       "amt": 50,
+       "unit": "g",
+       "note": "2 oz",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Small egg yolk",
+       "amt": 1,
+       "unit": "",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Coffee essence",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "or 2–3 tsp instant coffee dissolved in 1–2 tsp boiling water",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "To finish",
+     "items": [
+      {
+       "name": "Coffee butter icing",
+       "amt": null,
+       "unit": "",
+       "note": "for sandwiching",
+       "cat": "Other",
+       "skip": false
+      },
+      {
+       "name": "Icing sugar",
+       "amt": null,
+       "unit": "",
+       "note": "for dredging",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Heat the oven to 180°C (160°C fan) and grease a baking tray."
+      },
+      {
+       "t": "Rub [75g butter] into [175g self-raising flour], then add [50g caster sugar]."
+      },
+      {
+       "t": "Mix to a stiffish paste with [1 tsp coffee essence] and some of the [1 egg yolk]."
+      },
+      {
+       "t": "Roll into [24 balls], about the size of walnuts, and put them on the tray."
+      },
+      {
+       "t": "Bake for only 10–12 minutes, until just firm on the outside.",
+       "up": "The time is per tray. A bigger batch means more trays, not a longer bake."
+      },
+      {
+       "t": "Cool on a rack, then sandwich pairs together with **coffee butter icing** and dredge **icing sugar** over the top."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spicy-sausage-rice",
+   "title": "Spicy sausage rice",
+   "source": "",
+   "time": "About 40 min",
+   "tags": [
+    "Main"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 4
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Olive oil",
+       "amt": null,
+       "unit": "",
+       "note": "for frying",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Red onion",
+       "amt": 1,
+       "unit": "",
+       "note": "peeled and sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Red pepper",
+       "amt": 1,
+       "unit": "",
+       "note": "deseeded and chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Garlic cloves",
+       "amt": 2,
+       "unit": "",
+       "note": "peeled and finely sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Spiced sausages",
+       "amt": 5,
+       "unit": "",
+       "note": "e.g. Italian chilli, chorizo or merguez",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Smoked paprika",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "heaped",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Long-grain rice",
+       "amt": 200,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Glass white wine",
+       "amt": 0.5,
+       "unit": "",
+       "note": "",
+       "cat": "Other",
+       "skip": false
+      },
+      {
+       "name": "Chicken stock",
+       "amt": 500,
+       "unit": "ml",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Spring onions",
+       "amt": 4,
+       "unit": "",
+       "note": "trimmed and chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Tomato",
+       "amt": 1,
+       "unit": "",
+       "note": "chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Flat leaf parsley",
+       "amt": null,
+       "unit": "",
+       "note": "small bunch, roughly chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Sea salt and black pepper",
+       "amt": null,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Heat a glug of **olive oil** in a heavy-based casserole dish and fry [1 red onion] for 5 minutes, until soft but not coloured. Give it time on its own before adding anything else."
+      },
+      {
+       "t": "Add [1 red pepper] and [2 garlic cloves] and cook for 2 minutes."
+      },
+      {
+       "t": "Slit the skins of [5 sausages] and crumble the meat into the pan. Cook over a medium heat for 4–5 minutes, until coloured."
+      },
+      {
+       "t": "Add [1 tsp smoked paprika], mix, and season to taste."
+      },
+      {
+       "t": "Add [200g rice] and stir well so it soaks up the flavour."
+      },
+      {
+       "t": "Pour in [½ glass white wine] to deglaze, scraping up anything stuck to the bottom."
+      },
+      {
+       "t": "Add [500ml chicken stock] and bring to a simmer. Cook gently for 15–20 minutes, until the rice is tender and the liquid is almost all absorbed."
+      },
+      {
+       "t": "Take off the heat, gently fold in [4 spring onions], [1 tomato] and the **parsley**, and serve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chunky-chilli-con-carne-with-toasted-tortilla-strips",
+   "title": "Chunky chilli con carne with toasted tortilla strips",
+   "source": "Waitrose",
+   "time": "2 h 15 min",
+   "tags": [
+    "Main"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Oil",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Diced braising steak",
+       "amt": 1000,
+       "unit": "g",
+       "note": "2 × 500g packs",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Large onion",
+       "amt": 1,
+       "unit": "",
+       "note": "sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Hot chilli powder",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "or up to 3",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Cans chopped tomatoes",
+       "amt": 2,
+       "unit": "",
+       "note": "400g each",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Dried oregano",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Cocoa powder",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Cans red kidney beans",
+       "amt": 2,
+       "unit": "",
+       "note": "410g each, drained and rinsed",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Fresh coriander",
+       "amt": 20,
+       "unit": "g",
+       "note": "chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "To serve",
+     "items": [
+      {
+       "name": "Tortillas",
+       "amt": 400,
+       "unit": "g",
+       "note": "a pack",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Large ripe avocado",
+       "amt": 1,
+       "unit": "",
+       "note": "stoned, peeled and thinly sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Soured cream",
+       "amt": 142,
+       "unit": "ml",
+       "note": "a pot",
+       "cat": "Dairy and eggs",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Heat [1 tbsp oil] in a large flameproof casserole with a lid, or a large frying pan. Brown [1kg braising steak] in batches for 2–3 minutes."
+      },
+      {
+       "t": "Return all the meat to the pan, add [1 large onion] and cook for 2–3 minutes, until slightly softened."
+      },
+      {
+       "t": "Stir in [2 tsp hot chilli powder], [2 cans chopped tomatoes], [1 tsp dried oregano] and [1 tbsp cocoa powder], and season. If you used a frying pan, move everything to a casserole."
+      },
+      {
+       "t": "Cover, bring to the boil, then simmer for 1½ hours, stirring now and then."
+      },
+      {
+       "t": "Stir in [2 cans red kidney beans], cover and simmer for another 30 minutes, until the beef is tender. Uncover for the last 15 minutes, or longer for a thicker sauce."
+      },
+      {
+       "t": "Stir in most of the [20g coriander], keeping a little to garnish."
+      },
+      {
+       "t": "Just before serving, toast [400g tortillas] in a hot, dry frying pan for 1–2 minutes each side. Cool slightly and cut into strips."
+      },
+      {
+       "t": "Garnish with the rest of the **coriander** and serve with the tortilla strips, [1 avocado] and [142ml soured cream]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chilli-beef-lettuce-wraps",
+   "title": "Chilli beef lettuce wraps",
+   "source": "",
+   "time": "About 25 min",
+   "tags": [
+    "Starter",
+    "Main"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 4
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Olive oil",
+       "amt": null,
+       "unit": "",
+       "note": "for frying",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Lean minced beef",
+       "amt": 200,
+       "unit": "g",
+       "note": "",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Minced pork",
+       "amt": 200,
+       "unit": "g",
+       "note": "",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Toasted sesame oil",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "for frying",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Garlic cloves",
+       "amt": 2,
+       "unit": "",
+       "note": "peeled and finely chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Fresh root ginger",
+       "amt": null,
+       "unit": "",
+       "note": "5cm piece, peeled and finely chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Red chillies",
+       "amt": 1,
+       "unit": "",
+       "note": "or 2, deseeded and chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Light brown sugar",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Fish sauce",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Lime",
+       "amt": 1,
+       "unit": "",
+       "note": "zest, plus the juice of half",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Spring onions",
+       "amt": 3,
+       "unit": "",
+       "note": "trimmed and chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Sea salt and black pepper",
+       "amt": null,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Little gem lettuces",
+       "amt": 2,
+       "unit": "",
+       "note": "separated into leaves",
+       "cat": "Fruit and veg",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Dressing",
+     "items": [
+      {
+       "name": "Soy sauce",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Lime",
+       "amt": 0.5,
+       "unit": "",
+       "note": "juice (your note: ? 2 limes)",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Sesame oil",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Red chilli",
+       "amt": 0.5,
+       "unit": "",
+       "note": "thinly sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Coriander leaves",
+       "amt": null,
+       "unit": "",
+       "note": "small bunch, chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Fish sauce",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "or 2, to taste",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Light brown sugar",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Olive oil",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Heat a large frying pan with a little **olive oil**. Mix [200g minced beef] and [200g minced pork], season with salt and pepper and mix well."
+      },
+      {
+       "t": "Fry the mince in the hot pan for 5–7 minutes, until crisp, brown and broken down fine. Be bold with the colour. Drain in a sieve to keep it crisp."
+      },
+      {
+       "t": "Wipe out the pan and add [1 tbsp toasted sesame oil]. Add [2 garlic cloves], the **ginger** and [1 red chilli] with a pinch of salt and [1 tbsp light brown sugar], and fry for 2 minutes."
+      },
+      {
+       "t": "Add the drained mince and stir to mix."
+      },
+      {
+       "t": "Add [1 tbsp fish sauce] and heat through. Stir in the zest and some juice of [1 lime], then add [3 spring onions] and stir for 30 seconds. Turn off the heat."
+      },
+      {
+       "t": "Mix all the dressing ingredients together and adjust to taste."
+      },
+      {
+       "t": "Spoon the mince into the leaves of [2 little gem lettuces], drizzle with a little dressing and serve."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "easy-pumpkin-soup-and-crunchy-croutons",
+   "title": "Easy pumpkin soup and crunchy croutons",
+   "source": "",
+   "time": "About 50 min",
+   "tags": [
+    "Soup",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Pumpkin or butternut squash",
+       "amt": 1,
+       "unit": "",
+       "note": "about 1.2kg",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Onions",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Olive oil",
+       "amt": 3,
+       "unit": "tbsp",
+       "note": "2 for roasting, 1 for the croutons, plus extra to finish",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Eating apples",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Garlic cloves",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Fresh sage",
+       "amt": 10,
+       "unit": "g",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Stale bread",
+       "amt": 200,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Cheddar",
+       "amt": 50,
+       "unit": "g",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Vegetable stock cube",
+       "amt": 1,
+       "unit": "",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Boiling water",
+       "amt": 1,
+       "unit": "l",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Preheat the oven to 200°C (180°C fan, gas 6)."
+      },
+      {
+       "t": "Scrub [1 pumpkin], halve it, scoop out the seeds and roughly chop the flesh. Peel [2 onions] and cut into wedges."
+      },
+      {
+       "t": "Put it all in a large roasting tin, drizzle with [2 tbsp olive oil] and roast for 30 minutes, until soft and gnarly.",
+       "up": "The tin and time are for {orig}. For {now} you may need a second tin or a little longer.",
+       "down": "The time is for {orig}. At {now} it may be ready a little sooner."
+      },
+      {
+       "t": "Meanwhile, core [2 eating apples] and cut into wedges. Bash and peel [2 garlic cloves]."
+      },
+      {
+       "t": "Add the apples and garlic to the tin with a few **sage** leaves and roast for 10 more minutes."
+      },
+      {
+       "t": "Cut [200g stale bread] into 2cm chunks on a baking tray. Add the rest of the sage leaves, toss with [1 tbsp olive oil] and spread out. Grate over [20g Cheddar] and bake for 5 minutes, until golden and crisp."
+      },
+      {
+       "t": "Tip everything from the roasting tin into a large pan over a medium heat. Crumble in [1 vegetable stock cube], pour in [1 litre boiling water] and grate in the remaining [30g Cheddar]."
+      },
+      {
+       "t": "Bring to the boil and cook for a couple of minutes, then take off the heat and blitz until smooth."
+      },
+      {
+       "t": "Season, divide between bowls and top with the croutons and crispy sage. Finish with a drizzle of olive oil if you like. The soup freezes well (the croutons do not)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crumble-topping-with-variations",
+   "title": "Crumble topping (with variations)",
+   "source": "",
+   "time": "About 50 min",
+   "tags": [
+    "Dessert",
+    "Baking",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Plain or wholewheat flour",
+       "amt": 225,
+       "unit": "g",
+       "note": "the book prefers wholewheat",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 150,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 75,
+       "unit": "g",
+       "note": "at room temperature",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Basic topping",
+     "steps": [
+      {
+       "t": "Preheat the oven to 180°C (gas 4)."
+      },
+      {
+       "t": "Put [225g flour] in a large mixing bowl and sprinkle in [1 tsp baking powder]."
+      },
+      {
+       "t": "Add [75g butter] and rub it in lightly with your fingertips, until it looks crumbly and the fat is evenly spread."
+      },
+      {
+       "t": "Add [150g soft brown sugar] and mix well."
+      },
+      {
+       "t": "Sprinkle over the fruit in a pie dish, spreading it out with a fork. Bake on a high shelf for 30–40 minutes, until the top is tinged with brown.",
+       "up": "The dish size and time are for {orig}. For {now} use a bigger dish, which may need a little longer in the oven.",
+       "down": "The dish size and time are for {orig}. For {now} use a smaller dish and start checking a little earlier."
+      }
+     ]
+    },
+    {
+     "title": "Variations",
+     "steps": [
+      {
+       "t": "Oat topping: instead of all flour, use [110g wholewheat flour] and [110g jumbo or porridge oats]."
+      },
+      {
+       "t": "Muesli topping: instead of all flour, use [110g wholewheat flour] and [110g muesli]."
+      },
+      {
+       "t": "Nut topping: use [175g wholewheat flour] and [75g chopped nuts], with [75g butter] and only [75g soft brown sugar]."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spiced-apple-and-raisin-crumble",
+   "title": "Spiced apple and raisin crumble",
+   "source": "",
+   "time": "About 1 h",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "Filling",
+     "items": [
+      {
+       "name": "Bramley apples",
+       "amt": 900,
+       "unit": "g",
+       "note": "peeled and sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 25,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Ground cloves",
+       "amt": 0.25,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Ground cinnamon",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Raisins",
+       "amt": 75,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      }
+     ]
+    },
+    {
+     "title": "Crumble topping",
+     "items": [
+      {
+       "name": "Plain or wholewheat flour",
+       "amt": 225,
+       "unit": "g",
+       "note": "the book prefers wholewheat",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 150,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 75,
+       "unit": "g",
+       "note": "at room temperature",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Preheat the oven to 180°C (gas 4). You will need a 1.75 litre (3 pint) pie dish.",
+       "up": "The dish size and time are for {orig}. For {now} use a bigger dish, which may need a little longer in the oven.",
+       "down": "The dish size and time are for {orig}. For {now} use a smaller dish and start checking a little earlier."
+      },
+      {
+       "t": "Put [900g Bramley apples], [75g raisins], [25g soft brown sugar], [¼ tsp ground cloves] and [1 tsp ground cinnamon] in a saucepan with [2 tbsp water]. Cook gently until the apples are soft and fluffy."
+      },
+      {
+       "t": "Make the topping: rub [75g butter] into [225g flour] and [1 tsp baking powder] with your fingertips until crumbly, then mix in [150g soft brown sugar]."
+      },
+      {
+       "t": "Spoon the fruit into the pie dish and sprinkle the topping over. Even it out with a fork, but do not press it down."
+      },
+      {
+       "t": "Bake for 30–40 minutes, until the topping is tinged with brown."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rhubarb-and-ginger-crumble",
+   "title": "Rhubarb and ginger crumble",
+   "source": "",
+   "time": "About 1 h",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "Filling",
+     "items": [
+      {
+       "name": "Rhubarb",
+       "amt": 900,
+       "unit": "g",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 75,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Ground ginger",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Crumble topping",
+     "items": [
+      {
+       "name": "Plain or wholewheat flour",
+       "amt": 225,
+       "unit": "g",
+       "note": "the book prefers wholewheat",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 150,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 75,
+       "unit": "g",
+       "note": "at room temperature",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Preheat the oven to 180°C (gas 4). You will need a 1.75 litre (3 pint) pie dish.",
+       "up": "The dish size and time are for {orig}. For {now} use a bigger dish, which may need a little longer in the oven.",
+       "down": "The dish size and time are for {orig}. For {now} use a smaller dish and start checking a little earlier."
+      },
+      {
+       "t": "Cut [900g rhubarb] into chunks and put in a saucepan with [75g soft brown sugar] and [1 tsp ground ginger]. Cover and cook over a gentle heat for 15 minutes, stirring the uncooked pieces at the top down into the heat now and then."
+      },
+      {
+       "t": "Do not overcook it: it should be chunky, not mushy. Drain off about half the juice and put the fruit in the pie dish."
+      },
+      {
+       "t": "Make the topping: rub [75g butter] into [225g flour] and [1 tsp baking powder] with your fingertips until crumbly, then mix in [150g soft brown sugar]."
+      },
+      {
+       "t": "Sprinkle the topping over the fruit and bake for 30–40 minutes, until tinged with brown."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gooseberry-crumble",
+   "title": "Gooseberry crumble",
+   "source": "",
+   "time": "About 1 h",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "Filling",
+     "items": [
+      {
+       "name": "Gooseberries",
+       "amt": 900,
+       "unit": "g",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Caster sugar",
+       "amt": 175,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Crumble topping",
+     "items": [
+      {
+       "name": "Plain or wholewheat flour",
+       "amt": 225,
+       "unit": "g",
+       "note": "the book prefers wholewheat",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 150,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 75,
+       "unit": "g",
+       "note": "at room temperature",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Preheat the oven to 180°C (gas 4). You will need a 1.75 litre (3 pint) pie dish.",
+       "up": "The dish size and time are for {orig}. For {now} use a bigger dish, which may need a little longer in the oven.",
+       "down": "The dish size and time are for {orig}. For {now} use a smaller dish and start checking a little earlier."
+      },
+      {
+       "t": "Top and tail [900g gooseberries], put them in the pie dish and sprinkle with [175g caster sugar]."
+      },
+      {
+       "t": "Make the topping: rub [75g butter] into [225g flour] and [1 tsp baking powder] with your fingertips until crumbly, then mix in [150g soft brown sugar]."
+      },
+      {
+       "t": "Top the fruit straight away with the crumble and bake on the centre shelf for 40–45 minutes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "damson-or-plum-and-cinnamon-crumble",
+   "title": "Damson (or plum) and cinnamon crumble",
+   "source": "",
+   "time": "About 1 h",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "Filling",
+     "items": [
+      {
+       "name": "Damsons or plums",
+       "amt": 900,
+       "unit": "g",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Demerara sugar",
+       "amt": 110,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Ground cinnamon",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Crumble topping",
+     "items": [
+      {
+       "name": "Plain or wholewheat flour",
+       "amt": 225,
+       "unit": "g",
+       "note": "the book prefers wholewheat",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 150,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 75,
+       "unit": "g",
+       "note": "at room temperature",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Preheat the oven to 180°C (gas 4). You will need a 1.75 litre (3 pint) pie dish.",
+       "up": "The dish size and time are for {orig}. For {now} use a bigger dish, which may need a little longer in the oven.",
+       "down": "The dish size and time are for {orig}. For {now} use a smaller dish and start checking a little earlier."
+      },
+      {
+       "t": "Wash [900g damsons or plums] and put them whole in the pie dish. Plums should be stoned and halved, but damson stones are easier left in for eating round."
+      },
+      {
+       "t": "Sprinkle with [110g demerara sugar] and [1 tsp ground cinnamon]."
+      },
+      {
+       "t": "Make the topping: rub [75g butter] into [225g flour] and [1 tsp baking powder] with your fingertips until crumbly, then mix in [150g soft brown sugar]. The book suggests the nut topping for this one (see Crumble topping)."
+      },
+      {
+       "t": "Spread the topping over the fruit and bake for 30–40 minutes, until tinged with brown."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dried-fruit-crumble",
+   "title": "Dried fruit crumble",
+   "source": "",
+   "time": "Overnight soak, then about 1 h",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "Filling",
+     "items": [
+      {
+       "name": "Mixed dried fruits",
+       "amt": 450,
+       "unit": "g",
+       "note": "e.g. prunes, apricots, figs, raisins",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Large orange",
+       "amt": 1,
+       "unit": "",
+       "note": "zest and juice",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Demerara sugar",
+       "amt": 50,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Water",
+       "amt": 720,
+       "unit": "ml",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      }
+     ]
+    },
+    {
+     "title": "Crumble topping",
+     "items": [
+      {
+       "name": "Plain or wholewheat flour",
+       "amt": 225,
+       "unit": "g",
+       "note": "the book prefers wholewheat",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Soft brown sugar",
+       "amt": 150,
+       "unit": "g",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 75,
+       "unit": "g",
+       "note": "at room temperature",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Baking powder",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "level",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Day before",
+     "steps": [
+      {
+       "t": "Soak [450g mixed dried fruits] overnight in a deep bowl, covered with [720ml water]."
+      }
+     ]
+    },
+    {
+     "title": "On the day",
+     "steps": [
+      {
+       "t": "Preheat the oven to 180°C (gas 4). You will need a 1.75 litre (3 pint) pie dish.",
+       "up": "The dish size and time are for {orig}. For {now} use a bigger dish, which may need a little longer in the oven.",
+       "down": "The dish size and time are for {orig}. For {now} use a smaller dish and start checking a little earlier."
+      },
+      {
+       "t": "Drain off [150ml water] from the bowl, then put the fruit and the rest of the water in a saucepan and bring to a simmer."
+      },
+      {
+       "t": "Add [50g demerara sugar] and simmer for 10 minutes, or until the fruit is tender."
+      },
+      {
+       "t": "Stir in the zest and juice of [1 large orange] and pour it all into the pie dish."
+      },
+      {
+       "t": "Make the topping: rub [75g butter] into [225g flour] and [1 tsp baking powder] with your fingertips until crumbly, then mix in [150g soft brown sugar]. The oat topping also works well (see Crumble topping)."
+      },
+      {
+       "t": "Spread the topping over the fruit and bake for 30–40 minutes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apple-or-pear-crisp",
+   "title": "Apple or pear crisp",
+   "source": "FamilyFun (printout)",
+   "time": "About 1 h",
+   "tags": [
+    "Dessert",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 6
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Apples or pears",
+       "amt": 6,
+       "unit": "",
+       "note": "or 6 cups of slices",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Rolled oats",
+       "amt": 1.5,
+       "unit": "cup",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Brown sugar",
+       "amt": 0.75,
+       "unit": "cup",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Plain flour",
+       "amt": 0.25,
+       "unit": "cup",
+       "note": "all-purpose",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Ground cinnamon",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Ground nutmeg",
+       "amt": 0.25,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Salt",
+       "amt": 0.25,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Butter",
+       "amt": 0.5,
+       "unit": "cup",
+       "note": "1 stick (about 115g), softened",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Ground ginger",
+       "amt": null,
+       "unit": "",
+       "note": "optional (your note: ginger?)",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Lemon",
+       "amt": null,
+       "unit": "",
+       "note": "a little grated zest, optional (your note)",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Whipped cream or ice cream",
+       "amt": null,
+       "unit": "",
+       "note": "to serve",
+       "cat": "Dairy and eggs",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Heat the oven to 190°C and lightly butter an 8 or 9 inch (20–23cm) square baking pan. Or, as your note says, butter it generously and sprinkle with sugar before adding the fruit.",
+       "up": "The dish size and time are for {orig}. For {now} use a bigger dish, which may need a little longer in the oven.",
+       "down": "The dish size and time are for {orig}. For {now} use a smaller dish and start checking a little earlier."
+      },
+      {
+       "t": "Peel, core and slice [6 apples or pears] and arrange evenly in the pan. Add a little grated **lemon** zest if you like."
+      },
+      {
+       "t": "Mix [1½ cups rolled oats], [¾ cup brown sugar], [¼ cup flour], [1 tsp cinnamon], [¼ tsp nutmeg] and [¼ tsp salt], plus **ginger** if using. Shaking them together in a sealable bag works well."
+      },
+      {
+       "t": "Cut [½ cup butter] into small pieces, add to the oat mixture and knead or squeeze until it holds together."
+      },
+      {
+       "t": "Crumble the topping evenly over the fruit. Bake for 40–45 minutes, until golden brown and the juices bubble round the edges."
+      },
+      {
+       "t": "Cool slightly, then serve with **whipped cream or ice cream**."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ultimate-hummus-bowl",
+   "title": "Ultimate hummus bowl",
+   "source": "",
+   "time": "50 min",
+   "tags": [
+    "Starter",
+    "Main",
+    "Veggie"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 4
+   },
+   "sections": [
+    {
+     "title": "Flatbreads",
+     "items": [
+      {
+       "name": "Self-raising flour",
+       "amt": 300,
+       "unit": "g",
+       "note": "",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Greek yoghurt",
+       "amt": 200,
+       "unit": "g",
+       "note": "",
+       "cat": "Dairy and eggs",
+       "skip": false
+      },
+      {
+       "name": "Za'atar",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "plus 1 tsp to serve",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Salt",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Cold water",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Other",
+       "skip": true
+      }
+     ]
+    },
+    {
+     "title": "Hummus",
+     "items": [
+      {
+       "name": "Tins chickpeas",
+       "amt": 2,
+       "unit": "",
+       "note": "400g each, with their water",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Lemons",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Ground cumin",
+       "amt": 1.5,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Tahini",
+       "amt": 8,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Small garlic clove",
+       "amt": 1,
+       "unit": "",
+       "note": "optional",
+       "cat": "Fruit and veg",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "To serve",
+     "items": [
+      {
+       "name": "Radishes",
+       "amt": 200,
+       "unit": "g",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Harissa",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "or 2",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Pickled chillies",
+       "amt": null,
+       "unit": "",
+       "note": "a handful",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Olive oil",
+       "amt": null,
+       "unit": "",
+       "note": "to drizzle",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Salt and black pepper",
+       "amt": null,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "Flatbread dough",
+     "steps": [
+      {
+       "t": "Mix [300g self-raising flour], [200g Greek yoghurt], [2 tbsp za'atar] and [1 tsp salt] in a large bowl. Add [2 tbsp cold water] and mix to a dough, adding another tablespoon if it looks dry."
+      },
+      {
+       "t": "Knead on a lightly floured surface for 2 minutes until smooth. Cover with a tea towel and leave to rest."
+      }
+     ]
+    },
+    {
+     "title": "Hummus",
+     "steps": [
+      {
+       "t": "Tip [2 tins chickpeas] and their water into a saucepan and warm gently. Warm chickpeas make the creamiest hummus."
+      },
+      {
+       "t": "Ladle the chickpeas and a little of their water into a food processor (in two batches if it is small). Add [1½ tsp ground cumin], [8 tbsp tahini], the **garlic** if using, and the juice of half the [2 lemons]. Blitz for 2–3 minutes until completely smooth."
+      },
+      {
+       "t": "Season with salt and pepper, adding more lemon, or chickpea water for a looser texture."
+      },
+      {
+       "t": "Thinly slice [200g radishes] into a bowl, squeeze over the remaining **lemon** juice and season with salt. Set aside to quick-pickle."
+      }
+     ]
+    },
+    {
+     "title": "Flatbreads and serving",
+     "steps": [
+      {
+       "t": "Cut the dough into 8 pieces and roll into ovals about 5mm thick on a floured surface."
+      },
+      {
+       "t": "Heat a large non-stick frying pan until very hot. Cook the flatbreads one at a time for 2 minutes each side, until bubbled and charred in places. Stack them in a tea towel and sprinkle with a little water to keep them soft."
+      },
+      {
+       "t": "Spoon the hummus into a bowl, drizzle with plenty of **olive oil** and swirl [1 tbsp harissa] on top. Add a handful of **pickled chillies** and the radishes, sprinkle over the remaining **za'atar** and serve with the flatbreads."
+      },
+      {
+       "t": "To make it vegan, swap the flatbreads for pitta: cut into triangles, toss with olive oil and za'atar and bake at 200°C (180°C fan, gas 6) for 10 minutes until crisp."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenderstem-broccoli-satay-with-wild-rice",
+   "title": "Tenderstem broccoli satay with wild rice",
+   "source": "Waitrose",
+   "time": "25 min",
+   "tags": [
+    "Main",
+    "Veggie",
+    "Vegan"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 2
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Tenderstem broccoli",
+       "amt": 200,
+       "unit": "g",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Microwaveable wholegrain basmati and wild rice",
+       "amt": 250,
+       "unit": "g",
+       "note": "a pack",
+       "cat": "Flour and grains",
+       "skip": false
+      },
+      {
+       "name": "Large mild chilli",
+       "amt": 1,
+       "unit": "",
+       "note": "sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Roasted peanuts",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "roughly chopped",
+       "cat": "Baking and cupboard",
+       "skip": false
+      }
+     ]
+    },
+    {
+     "title": "Satay sauce",
+     "items": [
+      {
+       "name": "Coconut cream",
+       "amt": 30,
+       "unit": "g",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Smooth peanut butter",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "sugar-free",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Lime",
+       "amt": 0.5,
+       "unit": "",
+       "note": "juice, or up to 1 lime",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Reduced-salt soy sauce",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Maple syrup",
+       "amt": 0.5,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Small garlic clove",
+       "amt": 1,
+       "unit": "",
+       "note": "finely grated",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Fresh root ginger",
+       "amt": 0.5,
+       "unit": "tsp",
+       "note": "finely grated",
+       "cat": "Fruit and veg",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Heat a large non-stick frying pan over a medium-high heat. Trim [200g tenderstem broccoli] and halve the stems lengthways unless very thin."
+      },
+      {
+       "t": "Add to the pan with a splash of water and cover. Cook for 7–8 minutes, pressing down with a fish slice and turning now and then, until tender and charred."
+      },
+      {
+       "t": "Meanwhile, put [30g coconut cream] in a small saucepan with [2 tbsp peanut butter], the juice of [½ lime], [1 tbsp soy sauce], [½ tsp maple syrup], [1 garlic clove], [½ tsp ginger] and 1 tbsp water. Heat until just simmering, then take off the heat."
+      },
+      {
+       "t": "Heat [250g rice] following the pack instructions and divide between plates."
+      },
+      {
+       "t": "Top with the broccoli, spoon over the sauce and scatter with [1 chilli] and [2 tbsp roasted peanuts]. Serve straight away."
+      },
+      {
+       "t": "Tip: for extra crunch, scatter some crispy fried onions over with the peanuts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chermoula-salmon-with-freekeh",
+   "title": "Chermoula salmon with freekeh",
+   "source": "Waitrose",
+   "time": "25 min",
+   "tags": [
+    "Main"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 2
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Cucumber",
+       "amt": 200,
+       "unit": "g",
+       "note": "halved lengthways, seeds scooped out, sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Fine salt",
+       "amt": 0.25,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Clear honey",
+       "amt": 0.25,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Scottish salmon fillets",
+       "amt": 2,
+       "unit": "",
+       "note": "",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Chermoula paste",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "plus 1 tsp for the dressing",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Tahini",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Lemon juice",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "plus lemon wedges to serve",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Freekeh, black rice and chickpeas",
+       "amt": 300,
+       "unit": "g",
+       "note": "a ready-to-heat pack (The Levantine Table)",
+       "cat": "Flour and grains",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Preheat the grill to high, with a shelf at the top of the oven."
+      },
+      {
+       "t": "Toss [200g cucumber] with [¼ tsp fine salt] and [¼ tsp honey] and set aside until ready to serve."
+      },
+      {
+       "t": "Put [2 salmon fillets] in a foil-lined roasting tin and brush all over with [1 tbsp chermoula paste]. Grill on the top shelf for 7–8 minutes, until charred in places and cooked through."
+      },
+      {
+       "t": "Meanwhile, mix [1 tbsp tahini] with 1 tbsp ice-cold water, [1 tsp lemon juice] and 1 tsp chermoula paste."
+      },
+      {
+       "t": "Heat [300g freekeh, black rice and chickpeas] following the pack instructions. Divide between plates and top with the cucumber and flaked salmon (skin discarded)."
+      },
+      {
+       "t": "Drizzle with the tahini sauce and serve with lemon wedges."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "simple-goan-fish-curry",
+   "title": "Simple Goan fish curry",
+   "source": "",
+   "time": "About 30 min",
+   "tags": [
+    "Main"
+   ],
+   "created": "2026-12-18T20:30:00Z",
+   "updated": "2026-12-18T20:30:00Z",
+   "scale": {
+    "kind": "servings",
+    "base": 4
+   },
+   "sections": [
+    {
+     "title": "",
+     "items": [
+      {
+       "name": "Coriander seeds",
+       "amt": 4,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Cumin seeds",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Dried Kashmiri chillies",
+       "amt": 4,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Root ginger",
+       "amt": null,
+       "unit": "",
+       "note": "2cm piece, peeled and finely grated",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Garlic cloves",
+       "amt": 4,
+       "unit": "",
+       "note": "crushed",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Ground turmeric",
+       "amt": 1,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Salt and pepper",
+       "amt": null,
+       "unit": "",
+       "note": "",
+       "cat": "Herbs and spices",
+       "skip": false
+      },
+      {
+       "name": "Sunflower or rapeseed oil",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Onion",
+       "amt": 1,
+       "unit": "",
+       "note": "finely chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Large plum tomato",
+       "amt": 1,
+       "unit": "",
+       "note": "finely chopped",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Coconut milk",
+       "amt": 400,
+       "unit": "ml",
+       "note": "a can",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Palm sugar or soft light brown sugar",
+       "amt": 1,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Baking and cupboard",
+       "skip": false
+      },
+      {
+       "name": "Tamarind paste",
+       "amt": 2,
+       "unit": "tsp",
+       "note": "",
+       "cat": "Tins, jars and sauces",
+       "skip": false
+      },
+      {
+       "name": "Green chilli",
+       "amt": 1,
+       "unit": "",
+       "note": "deseeded and finely sliced",
+       "cat": "Fruit and veg",
+       "skip": false
+      },
+      {
+       "name": "Firm white fish fillets",
+       "amt": 500,
+       "unit": "g",
+       "note": "skinned, cut into 3cm chunks",
+       "cat": "Meat and fish",
+       "skip": false
+      },
+      {
+       "name": "Chopped coriander leaves",
+       "amt": 2,
+       "unit": "tbsp",
+       "note": "",
+       "cat": "Fruit and veg",
+       "skip": false
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "title": "",
+     "steps": [
+      {
+       "t": "Toast [4 tsp coriander seeds], [1 tsp cumin seeds] and [4 dried Kashmiri chillies] in a dry frying pan for about a minute."
+      },
+      {
+       "t": "Crush in a mortar and pestle, then mix in the **ginger**, [4 garlic cloves], [1 tsp ground turmeric] and 1 tsp salt."
+      },
+      {
+       "t": "Heat [2 tbsp oil] in a sauté pan over a medium heat and fry [1 onion] until soft and golden."
+      },
+      {
+       "t": "Stir in the spice mix and cook for a couple of minutes, then add [1 plum tomato] and cook until soft."
+      },
+      {
+       "t": "Add [400ml coconut milk], [1 tbsp sugar], [2 tsp tamarind paste] and [1 green chilli] and bring to just under the boil. Turn the heat down straight away and simmer for about 5 minutes, until slightly thickened. Taste for seasoning."
+      },
+      {
+       "t": "Season [500g white fish] all over, add it to the sauce and simmer gently for about 4 minutes, until cooked through."
+      },
+      {
+       "t": "Check the seasoning again, add [2 tbsp chopped coriander] and serve with rice."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
